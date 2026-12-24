@@ -1,5 +1,9 @@
 # Emberfall Vale
 
+[![make.fun](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/c/best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/wondrashorts/emberfall-vale/rank.svg)](https://make.fun/c/best-open-world-game-20261224-0000)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/wondrashorts/emberfall-vale/reward.svg)](https://make.fun/c/best-open-world-game-20261224-0000)
+
 An original open world errand for the desktop browser, built for make.fun's
 best open world game bounty. Five ember shards fell across a hand-placed
 valley; cross it on foot or by village cart, follow the pilgrim route past
